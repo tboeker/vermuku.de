@@ -12,9 +12,11 @@ dies ist die Homepage vom Verein für Musik und Kultur e.V. aus Dalhausen.
 # SPENDENAUFRUF
 
 Hey Leute, wir brauchen eine eigene Beschallugnsanlage für unsere Konzerte im Korbmacher-Museum. 
+
 Jeder Betrag hilft uns weiter.
 
-[Hier](/assets/downloads/Spendenaufruf_Beschallungsanlage_2026.pdf) haben wir alles zusammengefasst.
+[Hier](/assets/downloads/Spendenaufruf_Beschallungsanlage_2026.pdf) haben wir alle Informationen in einem Dokument zusammengefasst.
+
 
 Vielen Dank für Eure Unterstützung!
 
